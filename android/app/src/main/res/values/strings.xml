@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Broilabs SmartFarm</string>
+    <string name="title_activity_main">Broilabs SmartFarm</string>
+    <string name="package_name">org.duckdns.smartbroiler.app</string>
+    <string name="custom_url_scheme">org.duckdns.smartbroiler.app</string>
+</resources>
