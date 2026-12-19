@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: 'Broilabs SmartFarm',
   webDir: 'out',
   server: {
-    url: 'https://smartbroiler.duckdns.org',
+    url: 'https://broilabs.trpl.space',
     cleartext: true,
     androidScheme: 'https',
   },
